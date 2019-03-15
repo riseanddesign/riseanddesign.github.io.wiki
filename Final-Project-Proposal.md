@@ -1,8 +1,8 @@
-# Project Brief
-## Date: ### March 14, 2019
-## Professor: ### Abhay Sharma
-## Course Name: ### Web Production
-## Course Code: ### MTM6330_020
+# Project Title: 
+## Date: March 14, 2019
+## Professor: Abhay Sharma
+## Course Name: Web Production
+## Course Code: MTM6330_020
 
 
 
