@@ -16,20 +16,18 @@
 
 **Project Summary:**
 
-We will be using GitHub to work as a team to design a multi-page website for Design Students at Algonquin College to showcase their work and services. The website will be branded in line with Algonquin College's branding guideline for a clean, streamlined site. 
+We will be using GitHub to work as a team to design a multi-page website for design students at Algonquin College to showcase their work and services. The website will be branded in line with Algonquin College's branding guideline for a clean, streamlined site. 
 
 The website will have a homepage that displays featured products made by students and services offered. This page will also feature a small "about" section that describes the agency, their purpose and their mission to connect students with clients. 
 
 There will be a services page that outlines 5 services that the user can request; Animation, Graphic Design, Game Development, Illustration, and Music. 
 
-The products page will feature student work that has already been created and that is for sale. The products that are available will be in relation to; gifs, logos, game character designs, posters, and audio clips.
+The products page will feature student work that has already been created and that is available to request for purchase on the site. The products that are available will be in relation to; gifs, logos, game character designs, posters, and audio clips.
 
-Services- 6 animation, graphic design, game development, illustration, music
-products - gif design, logo design, character design, poster, sound clips
-multiple pages 
-contact page - form 
 
-features: social media links, css frameworks, icons, fonts, images
+There contact page will include social media links as well as a form to contact to request services. 
+
+This website will not be a self-serve sign-up website for students, it will be a website that showcases services and products that have been reviewed and approved and uploaded by a third party. 
 
 
 **Target Audience:**
