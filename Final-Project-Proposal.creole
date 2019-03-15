@@ -58,6 +58,7 @@ Meetings: Fridays at 3-4pm
 
 ----
 **Task List Plan:** 
+
 Specific Tasks: Assigned as Issues on GitHub.com
 
 Home page:
