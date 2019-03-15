@@ -1,4 +1,4 @@
-**Date:** March 14, 2019
+**Date:** March 15, 2019
 
 **Professor:** Abhay Sharma
 
@@ -8,7 +8,7 @@
 
 
 ----
-** Project Title:** 
+** Project Title:** Student Design Agency
 
 
 
@@ -16,8 +16,15 @@
 
 **Project Summary:**
 
-Branding?
-Services?
+Branding algonquin
+homepage- description of agency
+Services- 6 animation, graphic design, game development, illustration, music
+products - gif design, logo design, character design, poster, sound clips
+multiple pages 
+contact page - form 
+
+features: social media links, css frameworks, icons, fonts, images
+
 
 **Target Audience:**
 
@@ -61,13 +68,13 @@ Meetings: Fridays at 3-4pm
 
 Specific Tasks: Assigned as Issues on GitHub.com
 
-Home page:
+Home page: Home
 
-Contact Page or Testimonials:
+Contact Page: Ashok
 
-Products Page:
+Products Page: Wei
 
-Services Page:
+Services Page: Payal
 
 
 
