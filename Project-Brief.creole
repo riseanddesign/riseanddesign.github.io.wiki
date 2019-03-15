@@ -20,19 +20,19 @@ We will be using GitHub to work as a team to design a multi-page website for des
 
 The website will have a homepage that displays featured products previously made by students as well as the services offered by the students. This page will also feature a small "about" section that describes the agency, their purpose and their mission to connect students with clients. 
 
-There will be a services page that outlines 5 services that the user can request; Animation, Graphic Design, Game Development, Illustration, and Music. There will be small descriptions about each service included approximate quotes for time and cost.  
+There will be a services page that outlines 5 services that the user can request; Animation, Graphic Design, Game Development, Illustration, and Music. There will be small descriptions about each service including approximate quotes for time and cost.  
 
 The products page will feature student work that has already been created and that is available to request for purchase on the site. The products that are available will be in relation to; gifs, logos, game character designs, posters, and audio clips.
 
 
-There contact page will include social media links as well as a form to contact to request services. 
+The contact page will include social media links as well as a form for the user to request services. 
 
 This website will not be a self-serve sign-up website for students, it will be a website that showcases services and products that have been reviewed and approved and uploaded by a third party. 
 
 
 **Target Audience:**
 
-Individuals or businesses seeking out design work to be done by students who are up and coming with a fresh outlook on design. 
+Individuals or businesses seeking out design work to be done by students who are up-and-coming and who have a fresh outlook on media design. 
 
 
 ----
@@ -57,7 +57,7 @@ Meetings - Friday’s 3-4pm
 
 Work due - Wednesdays Prior to Due Date at 11:59 pm
 
-Assignment Submissions - Friday’s 4pm.
+Assignment Submissions - Friday’s 4 pm 
 ----
 **Communication Plan: **
 
@@ -72,7 +72,7 @@ Meetings: Fridays at 3-4pm
 
 Specific Tasks: Assigned as Issues on GitHub.com
 
-Home page: Home
+Home page: Adrian
 
 Contact Page: Ashok
 
