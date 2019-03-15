@@ -1,5 +1,3 @@
-** Project Title:** 
-
 **Date:** March 14, 2019
 
 **Professor:** Abhay Sharma
@@ -10,8 +8,7 @@
 
 
 ----
-
-
+** Project Title:** 
 
 
 
@@ -30,32 +27,19 @@ Individuals or businesses seeking out design work to be done by students who are
 ----
 
 
-
 **Organization Name:** Rise and Design
 
 **Team Members:** 
 
-Adrian Larocque 
+Adrian Larocque - Student #040579495
 
-Student #040579495
+Wei Cai - Student #040874894
 
-Wei Cai 
+Payalben Patel -Student #040918323
 
-Student #040874894
+Ashok Ashok - Student #?
 
-Payalben Patel
-
-Student #040918323
-
-Ashok Ashok
-
-Student #?
-
-
-
-
-
-
+----
 **Project Management Plan:**
 
 Meetings - Friday’s 3-4pm
@@ -63,12 +47,7 @@ Meetings - Friday’s 3-4pm
 Work due - Wednesdays Prior to Due Date at 11:59 pm
 
 Assignment Submissions - Friday’s 4pm.
-
-
-
-
-
-
+----
 **Communication Plan: **
 
 
@@ -77,8 +56,9 @@ General Communication: Facebook Messenger Group Chat
 Meetings: Fridays at 3-4pm
 
 
-
+----
 **Task List Plan:** 
+Specific Tasks: Assigned as Issues on GitHub.com
 
 Home page:
 
@@ -88,8 +68,6 @@ About Page:
 
 Services Page:
 
-
-Specific Task: Assigned as Issues on GitHub.com
 
 
 
